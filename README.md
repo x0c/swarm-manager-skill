@@ -51,4 +51,4 @@ The recorded rounds include the interesting case: in a runtime with no built-in 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).
