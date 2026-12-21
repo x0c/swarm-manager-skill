@@ -2,6 +2,10 @@
 
 # swarm-manager
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 An agent skill that switches your coding agent into **team-lead mode**: the primary agent decomposes your request into the smallest parallelizable units, dispatches as many sub-agents as possible concurrently, accepts each deliverable as it returns — and never writes a line of code itself.
 
 This is a mode you explicitly invoke, not something the model auto-triggers. It pays off on changes that span several independent files or responsibilities; for a one-file fix it is overkill.
